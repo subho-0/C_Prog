@@ -1,6 +1,6 @@
 #include<stdio.h>
 int main(){
-    char arr[]="Whats the size of this string?";
+    char arr[]="Hello";
     int i=0,count=0;
     while(arr[i]!='\0'){
         count++;
